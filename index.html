@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iSocial</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Grape+Nuts&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div id="logo">
+            <img src="/logo.png" alt="logo">
+            <h1>iSocial</h1>
+        </div>
+        <p id="rights">© 2025 Peach. All rights are not reserved.</p>
+    </header>
+    <h2>¿What's on your mind?</h2>
+    <form id="postForm" onsubmit="event.preventDefault(); postData()">
+        <label for="postTitle">Tittle:</label>
+        <input type="text" id="postTitle" required>
+        <label for="postBody">Comment: </label>
+        <textarea type="text" id="postBody" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+    <ul id="postList"></ul>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
