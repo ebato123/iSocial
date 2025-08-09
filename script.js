@@ -31,7 +31,7 @@ function renderPostList() {
             <input type="text" id="editTitle-${post.id}" value="${post.title}" required>
             <label for="editBody"> Comentario: </label>
             <textarea id="editBody-${post.id}" required>${post.body}</textarea>
-            <button onclick="updatePost(${post.id})"> Actualizar </button>
+            <button onclick="updatePost(${post.id})"> Update </button>
         </div>
         `
         postList.appendChild(listItem)
